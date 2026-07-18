@@ -1,0 +1,58 @@
+# --- Environment files, secrets, credentials, local config ---
+.env
+.env.*
+!.env.example
+*.env
+secrets.*
+*.secret
+*.key
+*.pem
+credentials.json
+azure.json
+
+# --- Agent local cache (embeddings index, etc.) ---
+.agent_cache/
+
+# --- Python build artifacts / caches ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+# --- Virtual environments / dependency folders ---
+.venv/
+venv/
+env/
+ENV/
+node_modules/
+
+# --- Logs ---
+*.log
+logs/
+
+# --- IDE / editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS-generated ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
