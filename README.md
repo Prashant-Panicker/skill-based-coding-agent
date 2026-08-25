@@ -1,9 +1,12 @@
-# Azure Coding Agent
+# Skill-Guided Coding Agent
 
-A minimal, self-contained "Copilot-style" CLI agent that uses your Azure
-OpenAI Foundry deployment to explore, search, and edit code in a local
-repository. It authenticates either with an API key or through your existing
-`az login` (Azure AD) session.
+A self-contained CLI coding agent that uses Azure OpenAI Foundry to map,
+search, test, and edit a local repository. Repository-aware skills guide the
+work, while checkpoints, explicit approvals, bounded tools, and post-edit
+checks keep changes reviewable.
+
+Semantic search is an optional embedding-backed tool enabled by an Azure
+embedding deployment; exact repository search remains available without it.
 
 ## How it works
 
